@@ -38,7 +38,7 @@ dependencies = [
     "uvicorn>=0.28.0",
     "pydantic>=2.6.0",
     "rich>=13.7.0",
-    "cryptography>=42.0.0",
+    "cryptography>=50.0.0",
 ]
 
 [project.optional-dependencies]
